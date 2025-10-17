@@ -36,7 +36,7 @@ Las listas mutables (`mutableListOf`, `mutableSet`, `mutableMap`) te permiten us
 
 ```kotlin
 // Creamos una lista mutable de Strings
-val nombres: MutableList<String> = mutableListOf()
+val nombres: List<String> = mutableListOf()
 
 // Añadimos elementos
 nombres.add("Oscar")
